@@ -8,7 +8,7 @@ public class Principal {
         Carrera carrera = new Carrera();
         Thread[] corredores = new Thread[Carrera.NUMERO_CORREDORES];
 
-        // Se crea los 4 hilos y los ponemos a esperar a la salida
+        // Creamos los 4 hilos y los ponemos a esperar a la salida
         for (int i = 0; i < corredores.length; i++) {
             corredores[i] = new Thread(new Corredor(i + 1, carrera));
         }
