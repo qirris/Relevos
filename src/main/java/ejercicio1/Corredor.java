@@ -19,12 +19,12 @@ public class Corredor implements Runnable {
 
             // Es para simular el tiempo que tarda el corredor en hacer su tramo
             System.out.println("Soy el hilo " + numero + ", corriendo...");
-            Thread.sleep(500);
+            Thread.sleep(2000);
 
             if (numero < Carrera.NUMERO_CORREDORES) {
                 System.out.println("Terminé. Paso el testigo al hilo " + (numero + 1));
                 // Es para esperar dos segundos antes de dar el turno al siguiente corredor
-                Thread.sleep(2000);
+                Thread.sleep(0);
                 carrera.pasarTestigo();
             } else {
                 System.out.println("Terminé!");

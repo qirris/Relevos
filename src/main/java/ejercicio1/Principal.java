@@ -20,8 +20,7 @@ public class Principal {
         try {
             if (carrera.esperarPreparados()) {
                 System.out.println("Todos los hilos creados.");
-                System.out.println("Pulsa Enter para dar la salida.");
-                Entrada.cadena();
+                Thread.sleep(2000);
                 carrera.darSalida();
             }
 
